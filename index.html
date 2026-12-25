@@ -8,43 +8,18 @@
     
     
 </head>
-<body>
-   
-
-   
-    <header class="hero-header">
-        <div class="header-glow"></div>
-        <p class="eyebrow">A little something for Best Pren</p>
-        <h1>Counting down to your day</h1>
-        <p class="header-message">November 14, 2026 is almost here.</p>
-        <div class="countdown" aria-label="Countdown to November 14, 2026">
-            <div class="countdown-unit">
-                <span id="days" class="countdown-value">0</span>
-                <span class="countdown-label">days</span>
-            </div>
-            <span class="countdown-divider">:</span>
-            <div class="countdown-unit">
-                <span id="hours" class="countdown-value">00</span>
-                <span class="countdown-label">hours</span>
-            </div>
-            <span class="countdown-divider">:</span>
-            <div class="countdown-unit">
-                <span id="minutes" class="countdown-value">00</span>
-                <span class="countdown-label">minutes</span>
-            </div>
-            <span class="countdown-divider">:</span>
-            <div class="countdown-unit">
-                <span id="seconds" class="countdown-value">00</span>
-                <span class="countdown-label">seconds</span>
-            </div>
+<body id="top">
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-brand" href="#top">Wala pa akong naiisip</a>
+        <div class="nav-links">
+            <a href="#memories">Memories</a>
+            <a href="#birthday">Birthday</a>
+            <a href="#surprise">Surprise</a>
         </div>
-        <span class="header-heart" aria-hidden="true">♥</span>
-    </header>
-
-   
+    </nav>
 
     <!-- SECTION 1 - FIRST MEETING -->
-    <section class="section">
+    <section id="memories" class="section">
         <div class="container">
             <!-- LEFT SIDE - MESSAGE -->
             <div class="message-box">
@@ -154,7 +129,7 @@
     </section>
 
     <!-- SECTION 4 - GRAND FINALE (Bro Version) -->
-<section class="section">
+<section id="birthday" class="section">
     <div class="container">
         <div class="message-box">
             <span class="date-badge">HAPPY BIRTHDAY</span>
@@ -197,7 +172,7 @@
 </section>
 
     <!-- SPECIAL CODE UNLOCK -->
-    <section class="code-section" aria-labelledby="code-title">
+    <section id="surprise" class="code-section" aria-labelledby="code-title">
         <div class="code-card">
             <span class="date-badge">ONE LAST SURPRISE</span>
             <h2 id="code-title" class="message-title">Have a special code?</h2>
@@ -217,24 +192,6 @@
     <footer style="text-align: center; padding: 2rem; opacity: 0.7;">
         <p>Made with ❤️ for an amazing friend</p>
     </footer>
-
-    <aside id="countdown-bot" class="countdown-bot" aria-label="Countdown bot">
-        <button id="bot-close" class="bot-close" type="button" aria-label="Close countdown bot">&times;</button>
-        <img id="bot-avatar" class="bot-avatar" src="images/listening.JPG" alt="You listening">
-        <div class="bot-content">
-            <p class="bot-name">Countdown Bot</p>
-            <p class="bot-question">What are you doing here?</p>
-            <div id="bot-options" class="bot-options">
-                <button class="bot-option" type="button" data-reply="visiting">Just visiting the page</button>
-                <button class="bot-option" type="button" data-reply="hint">Trying to find a hint to the code</button>
-                <button id="bot-code-request" class="bot-option bot-follow-up" type="button">Can you please tell me the code?</button>
-                <button id="bot-please" class="bot-option bot-prank-option" type="button">Pleasee</button>
-                <button id="bot-nevermind" class="bot-option bot-prank-option" type="button">Nevermind</button>
-            </div>
-            <p id="bot-reply" class="bot-reply" role="status" aria-live="polite"></p>
-        </div>
-    </aside>
-    <button id="bot-open" class="bot-open" type="button">Ask the bot</button>
 
     <script src="script.js"></script>
 
